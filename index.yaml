@@ -11,18 +11,6 @@ entries:
     urls:
     - https://bluestep-systems.github.io/charts/apt-cacher-ng-0.1.0.tgz
     version: 0.1.0
-  b6p-health:
-  - apiVersion: v2
-    appVersion: 26.12.12.00
-    created: "2026-12-12T01:51:21.896008736Z"
-    description: b6p-health checks BlueStep translate servers end to end and alerts
-      by text and email when a test fails.
-    digest: 4c465c85d3c8b7833df77c98581a5b560f6c7c5df925ada4ac0e2d7233be05d0
-    name: b6p-health
-    type: application
-    urls:
-    - https://bluestep-systems.github.io/charts/b6p-health-26.12.1200.tgz
-    version: 26.12.1200
   bandwidth:
   - apiVersion: v2
     appVersion: 26.11.30.00
@@ -298,57 +286,6 @@ entries:
     type: application
     urls:
     - https://bluestep-systems.github.io/charts/bandwidth-0.1.0.tgz
-    version: 0.1.0
-  bsthealth:
-  - apiVersion: v2
-    appVersion: 25.12.16.00
-    created: "2026-12-12T01:51:21.927698998Z"
-    description: A Helm chart for Kubernetes
-    digest: 211cd49a269dbfffed486e3800f8ffeb591b902fd36568ebe19ba9635630bd5e
-    name: bsthealth
-    type: application
-    urls:
-    - https://bluestep-systems.github.io/charts/bsthealth-25.12.1600.tgz
-    version: 25.12.1600
-  - apiVersion: v2
-    appVersion: 25.04.15.01
-    created: "2026-12-12T01:51:21.927296226Z"
-    description: A Helm chart for Kubernetes
-    digest: 3c75e191bb8b623d6ac91625f3173198912d668e8428a3d070ebfdea6778d89d
-    name: bsthealth
-    type: application
-    urls:
-    - https://bluestep-systems.github.io/charts/bsthealth-0.1.7.tgz
-    version: 0.1.7
-  - apiVersion: v2
-    appVersion: 1.16.6
-    created: "2026-12-12T01:51:21.926940342Z"
-    description: A Helm chart for Kubernetes
-    digest: 25d1ff21fa9f20f5957927667777d0234cc60957033ad1be8ad630381c48c0b0
-    name: bsthealth
-    type: application
-    urls:
-    - https://bluestep-systems.github.io/charts/bsthealth-0.1.6.tgz
-    version: 0.1.6
-  - apiVersion: v2
-    appVersion: 1.16.5
-    created: "2026-12-12T01:51:21.926523924Z"
-    description: A Helm chart for Kubernetes
-    digest: d113f5c015ed85b5260c95733c6635b593c7cdbc5c95f63d0ffae7263878b7cd
-    name: bsthealth
-    type: application
-    urls:
-    - https://bluestep-systems.github.io/charts/bsthealth-0.1.5.tgz
-    version: 0.1.5
-  - apiVersion: v2
-    appVersion: 1.16.0
-    created: "2026-12-12T01:51:21.926150828Z"
-    description: A Helm chart for Kubernetes
-    digest: 2983cec0ea90273644a2410415643d23b3f363fddfbf232103ca7ef6b41ef122
-    name: bsthealth
-    type: application
-    urls:
-    - https://bluestep-systems.github.io/charts/bsthealth-0.1.0.tgz
     version: 0.1.0
   builder-web:
   - apiVersion: v2
